@@ -45,6 +45,9 @@ a{text-decoration:none;color:inherit}
 
 
 .nav>li>a{display:flex;align-items:center;gap:5px;padding:8px 12px;border-radius:8px;color:var(--muted);transition:all .2s;white-space:nowrap;font-weight:600}
+.nav>li>button.services-trigger{display:flex;align-items:center;gap:5px;padding:8px 12px;border-radius:8px;color:var(--muted);transition:all .2s;white-space:nowrap;font-weight:600;font-size:inherit;font-family:inherit;line-height:inherit;background:none;border:0;cursor:pointer}
+.nav>li>button.services-trigger:hover{color:var(--navy);background:var(--section)}
+.nav>li>button.services-trigger:focus-visible{outline:2px solid var(--navy);outline-offset:2px}
 .nav>li>a:hover,.nav>li>a.active{color:var(--navy);background:var(--section)}
 .nav-arrow{width:14px;height:14px;transition:transform .2s;flex-shrink:0}
 .nav>li.open .nav-arrow{transform:rotate(180deg)}
@@ -611,7 +614,7 @@ footer img{filter:brightness(0) invert(1)!important;}
       "name": "What is the minimum credit score required?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Most programs require a minimum credit score of 620. Better terms and pricing are typically available at 680\u2013700+. For bridge and asset-based loans, deal strength and property value can carry significant weight alongside credit."
+        "text": "DSCR rental loans typically require a minimum credit score of 680, and we can go down to 660 with compensating factors. Fix & flip and bridge loans start at 620. For bridge and asset-based loans, deal strength and property value can carry significant weight alongside credit."
       }
     },
     {
@@ -627,7 +630,7 @@ footer img{filter:brightness(0) invert(1)!important;}
       "name": "What DSCR ratio do I need to qualify?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Most programs require a minimum DSCR of 1.0x to 1.25x, depending on the lender and property type. A higher ratio means better terms and easier approval. Some programs allow sub-1.0 DSCR with compensating factors \u2014 submit your deal and we'll find the right fit."
+        "text": "The standard minimum DSCR is 1.0x (rent covers the full payment). A higher ratio means better terms and easier approval, and we can go as low as 0.75x with compensating factors \u2014 submit your deal and we'll find the right fit."
       }
     },
     {
@@ -779,8 +782,8 @@ footer img{filter:brightness(0) invert(1)!important;}
     <nav class="nav">
       <li><a href="/">Home</a></li>
       <li>
-        <a href="#" class="services-trigger">Services <svg class="nav-arrow" viewBox="0 0 14 14" fill="none"><path d="M3 5l4 4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-        <div class="dropdown">
+        <button type="button" class="services-trigger" aria-haspopup="true" aria-expanded="false" aria-controls="services-menu">Services <svg class="nav-arrow" viewBox="0 0 14 14" fill="none"><path d="M3 5l4 4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <div class="dropdown" id="services-menu">
           <a href="/dscr-rental-loans"><span class="dropdown-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></span><span class="dropdown-text"><strong>DSCR Rental Loans</strong><span>Cash flow-based qualification</span></span></a>
           <a href="/fix-and-flip"><span class="dropdown-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg></span><span class="dropdown-text"><strong>Fix &amp; Flip Loans</strong><span>Fast capital for rehab projects</span></span></a>
           <a href="/bridge-loans"><span class="dropdown-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span><span class="dropdown-text"><strong>Bridge Loans</strong><span>Short-term timing solutions</span></span></a>
@@ -906,7 +909,7 @@ footer img{filter:brightness(0) invert(1)!important;}
             What is the minimum credit score required?
             <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
           </div>
-          <div class="faq-answer"><div class="faq-answer-inner">Most programs require a <strong>minimum credit score of 620</strong>. Better terms and pricing are typically available at 680–700+. For bridge and asset-based loans, deal strength and property value can carry significant weight alongside credit.</div></div>
+          <div class="faq-answer"><div class="faq-answer-inner">DSCR rental loans typically require a <strong>minimum credit score of 680</strong>, and we can go down to 660 with compensating factors. Fix &amp; flip and bridge loans start at <strong>620</strong>. For bridge and asset-based loans, deal strength and property value can carry significant weight alongside credit.</div></div>
         </div>
       </div>
 
@@ -930,7 +933,7 @@ footer img{filter:brightness(0) invert(1)!important;}
             What DSCR ratio do I need to qualify?
             <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
           </div>
-          <div class="faq-answer"><div class="faq-answer-inner">Most programs require a minimum DSCR of <strong>1.0x to 1.25x</strong>, depending on the lender and property type. A higher ratio means better terms and easier approval. Some programs allow sub-1.0 DSCR with compensating factors — submit your deal and we'll find the right fit.</div></div>
+          <div class="faq-answer"><div class="faq-answer-inner">The standard minimum DSCR is <strong>1.0x</strong> (rent covers the full payment). A higher ratio means better terms and easier approval, and we can go as low as <strong>0.75x</strong> with compensating factors — submit your deal and we'll find the right fit.</div></div>
         </div>
 
         <div class="faq-item">
@@ -970,7 +973,7 @@ footer img{filter:brightness(0) invert(1)!important;}
             How fast can I close on a fix &amp; flip loan?
             <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
           </div>
-          <div class="faq-answer"><div class="faq-answer-inner">Most fix &amp; flip loans close in <strong>7–14 days</strong> from approval. In some cases, we can move faster. Speed depends on the completeness of your submission — the more detail you provide upfront, the faster we can move.</div></div>
+          <div class="faq-answer"><div class="faq-answer-inner">Most fix &amp; flip loans close in <strong>2–3 weeks</strong>. In some cases, we can move faster. Speed depends on the completeness of your submission — the more detail you provide upfront, the faster we can move.</div></div>
         </div>
 
         <div class="faq-item">
@@ -1082,7 +1085,7 @@ footer img{filter:brightness(0) invert(1)!important;}
             How long does it take to close?
             <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
           </div>
-          <div class="faq-answer"><div class="faq-answer-inner">Typical closing timelines: <strong>Bridge &amp; Fix/Flip: 7–14 days</strong> from approval. <strong>DSCR Rental: 20–30 days</strong>. Closings can move faster when documentation is complete and there are no title issues. We work on your timeline — not a bank's.</div></div>
+          <div class="faq-answer"><div class="faq-answer-inner">Typical closing timelines: <strong>Bridge &amp; Fix/Flip: 2–3 weeks</strong>. <strong>DSCR Rental: about 15 days</strong> after all conditions are met. Closings can move faster when documentation is complete and there are no title issues. We work on your timeline — not a bank's.</div></div>
         </div>
 
         <div class="faq-item">
@@ -1299,6 +1302,7 @@ function jumpTo(e, id) {
   }
 
   function stopPick(){
+    if(!btn||!overlay||!tip)return;
     picking=false;
     btn.style.display='';
     overlay.style.display='none';
@@ -1368,8 +1372,9 @@ function jumpTo(e, id) {
 <!-- End CBiz Feedback Widget -->
 
 <!-- Start of HubSpot Embed Code -->
-<script type="text/javascript" id="hs-script-loader" async defer src="//js-na2.hs-scripts.com/244613134.js"></script>
+<script type="text/javascript" id="hs-script-loader" async defer src="https://js-na2.hs-scripts.com/244613134.js"></script>
 <!-- End of HubSpot Embed Code -->
 <div class="sticky-apply"><a href="https://credealapp.com/broker/recUOfm54KPuAc1I5" target="_blank" rel="noopener">Apply Now →</a></div>
+<script>(function(){var t=document.querySelector('.services-trigger');if(!t||!t.parentElement)return;var li=t.parentElement;new MutationObserver(function(){t.setAttribute('aria-expanded',li.classList.contains('open')?'true':'false');}).observe(li,{attributes:true,attributeFilter:['class']});})();</script>
 </body>
 </html>

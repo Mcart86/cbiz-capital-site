@@ -127,6 +127,9 @@ h1{font-size:clamp(48px,5.5vw,80px);line-height:.96;letter-spacing:-2.5px;margin
 .nav{display:flex;gap:4px;align-items:center;font-size:14px;font-weight:600;list-style:none;padding:0;margin:0}
 .nav>li{position:relative;list-style:none}
 .nav>li>a{display:flex;align-items:center;gap:5px;padding:8px 12px;border-radius:8px;color:var(--muted);transition:all .2s;white-space:nowrap;font-weight:600;text-decoration:none}
+.nav>li>button.services-trigger{display:flex;align-items:center;gap:5px;padding:8px 12px;border-radius:8px;color:var(--muted);transition:all .2s;white-space:nowrap;font-weight:600;font-size:inherit;font-family:inherit;line-height:inherit;background:none;border:0;cursor:pointer}
+.nav>li>button.services-trigger:hover{color:var(--navy);background:var(--section)}
+.nav>li>button.services-trigger:focus-visible{outline:2px solid var(--navy);outline-offset:2px}
 .nav>li>a:hover,.nav>li>a.active{color:var(--navy);background:var(--section)}
 .nav-arrow{width:14px;height:14px;transition:transform .2s;flex-shrink:0}
 .nav>li.open .nav-arrow{transform:rotate(180deg)}
@@ -622,8 +625,8 @@ footer img{filter:brightness(0) invert(1)!important;}
         <nav class="nav">
       <li><a href="/">Home</a></li>
       <li>
-        <a href="#" class="services-trigger">Services <svg class="nav-arrow" viewBox="0 0 14 14" fill="none"><path d="M3 5l4 4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-        <div class="dropdown">
+        <button type="button" class="services-trigger" aria-haspopup="true" aria-expanded="false" aria-controls="services-menu">Services <svg class="nav-arrow" viewBox="0 0 14 14" fill="none"><path d="M3 5l4 4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <div class="dropdown" id="services-menu">
           <a href="/dscr-rental-loans"><span class="dropdown-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></span><span class="dropdown-text"><strong>DSCR Rental Loans</strong><span>Cash flow-based qualification</span></span></a>
           <a href="/fix-and-flip"><span class="dropdown-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg></span><span class="dropdown-text"><strong>Fix &amp; Flip Loans</strong><span>Fast capital for rehab projects</span></span></a>
           <a href="/bridge-loans"><span class="dropdown-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span><span class="dropdown-text"><strong>Bridge Loans</strong><span>Short-term timing solutions</span></span></a>
@@ -695,7 +698,7 @@ footer img{filter:brightness(0) invert(1)!important;}
   <div class="proof-strip">
     <div class="proof-inner">
       <div class="proof-item"><strong>24–48 hrs</strong><span>Terms Reviewed</span></div>
-      <div class="proof-item"><strong>20–30 Days</strong><span>To Close</span></div>
+      <div class="proof-item"><strong>~15 Days</strong><span>To Close After Conditions</span></div>
       <div class="proof-item"><strong>LLC</strong><span>Ownership Friendly</span></div>
       <div class="proof-item"><strong>Nationwide</strong><span>Lending Options</span></div>
     </div>
@@ -747,9 +750,10 @@ footer img{filter:brightness(0) invert(1)!important;}
     <h2>General Requirements</h2>
     <p class="section-lead">Typical loan parameters for DSCR rental financing. Every deal is different — submit your scenario for a specific review.</p>
     <div class="req-grid">
-      <div class="req-card reveal"><h4>Minimum DSCR</h4><p>1.0x – 1.25x</p><span>Varies by lender and property type</span></div>
+      <div class="req-card reveal"><h4>Minimum DSCR</h4><p>1.0x Standard</p><span>As low as 0.75x with compensating factors</span></div>
       <div class="req-card reveal"><h4>Loan Amounts</h4><p>$100K – $3M+</p><span>Single-family, multi-unit, and portfolios</span></div>
-      <div class="req-card reveal"><h4>Credit Score</h4><p>620+ Minimum</p><span>Better pricing available at 700+</span></div>
+      <div class="req-card reveal"><h4>Credit Score</h4><p>680+ Standard</p><span>Down to 660 with compensating factors</span></div>
+      <div class="req-card reveal"><h4>Max LTV</h4><p>Up to 80%</p><span>Purchase &amp; rate/term refi. Cash-out up to 75%</span></div>
       <div class="req-card reveal"><h4>Property Types</h4><p>SFR, 2–4 Units, Condos</p><span>Short-term rental scenarios available</span></div>
       <div class="req-card reveal"><h4>Ownership</h4><p>Individual or LLC</p><span>Entity-level ownership supported</span></div>
       <div class="req-card reveal"><h4>Use of Funds</h4><p>Purchase or Refinance</p><span>Rate/term and cash-out available</span></div>
@@ -973,6 +977,7 @@ footer img{filter:brightness(0) invert(1)!important;}
   }
 
   function stopPick(){
+    if(!btn||!overlay||!tip)return;
     picking=false;
     btn.style.display='';
     overlay.style.display='none';
@@ -1042,8 +1047,9 @@ footer img{filter:brightness(0) invert(1)!important;}
 <!-- End CBiz Feedback Widget -->
 
 <!-- Start of HubSpot Embed Code -->
-<script type="text/javascript" id="hs-script-loader" async defer src="//js-na2.hs-scripts.com/244613134.js"></script>
+<script type="text/javascript" id="hs-script-loader" async defer src="https://js-na2.hs-scripts.com/244613134.js"></script>
 <!-- End of HubSpot Embed Code -->
 <div class="sticky-apply"><a href="https://credealapp.com/broker/recUOfm54KPuAc1I5" target="_blank" rel="noopener">Apply Now →</a></div>
+<script>(function(){var t=document.querySelector('.services-trigger');if(!t||!t.parentElement)return;var li=t.parentElement;new MutationObserver(function(){t.setAttribute('aria-expanded',li.classList.contains('open')?'true':'false');}).observe(li,{attributes:true,attributeFilter:['class']});})();</script>
 </body>
 </html>

@@ -163,6 +163,7 @@ footer img{filter:brightness(0) invert(1)!important;}
   }
 
   function stopPick(){
+    if(!btn||!overlay||!tip)return;
     picking=false;
     btn.style.display='';
     overlay.style.display='none';
@@ -232,7 +233,7 @@ footer img{filter:brightness(0) invert(1)!important;}
 <!-- End CBiz Feedback Widget -->
 
 <!-- Start of HubSpot Embed Code -->
-<script type="text/javascript" id="hs-script-loader" async defer src="//js-na2.hs-scripts.com/244613134.js"></script>
+<script type="text/javascript" id="hs-script-loader" async defer src="https://js-na2.hs-scripts.com/244613134.js"></script>
 <!-- End of HubSpot Embed Code -->
 </body>
 </html>
